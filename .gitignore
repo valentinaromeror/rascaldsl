@@ -1,0 +1,12 @@
+# Maven
+target/
+*.log
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Rascal output
+instance/output/
