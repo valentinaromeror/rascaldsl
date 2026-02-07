@@ -8,5 +8,4 @@ target/
 # Mac
 .DS_Store
 
-# Rascal output
-instance/output/
+
